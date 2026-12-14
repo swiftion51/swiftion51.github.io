@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>某些手术需要护士给患者手淫_术前术后护理规范与伦理边界_生殖健康手术辅助说明</title>
+<meta name="description" content="解析某些手术需要护士给患者手淫的临床背景、术前术后辅助流程、伦理规范与患者知情同意要点，提供生殖健康手术护理说明与常见问题解答。">
+<meta name="keywords" content="某些手术需要护士给患者手淫,手术护理规范,生殖健康,术前准备,伦理边界,知情同意">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.org/surgery-nursing-guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="某些手术需要护士给患者手淫_术前术后护理规范与伦理边界_生殖健康手术辅助说明">
+<meta property="og:description" content="解析某些手术需要护士给患者手淫的临床背景、术前术后辅助流程、伦理规范与患者知情同意要点。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#1f6f78;
+  --brand-dark:#12464d;
+  --brand-light:#e3f2f3;
+  --accent:#c96a4b;
+  --ink:#17282c;
+  --ink-soft:#4a6065;
+  --line:#d5e2e4;
+  --bg:#f7fbfb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,70,77,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .2vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-weight:800;font-size:clamp(1rem,1.4vw,1.22rem);color:var(--brand-dark);letter-spacing:.02em;display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);flex:none;}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);
+  padding:.42rem .8rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.15rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{display:block;padding:.45rem .72rem;border-radius:9px;font-size:.92rem;color:var(--ink-soft);transition:background .2s,color .2s;}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 62%,#2f8b92);
+  color:#fff;padding:clamp(2.2rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.6rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -8% -30% auto;width:46vw;height:46vw;max-width:560px;max-height:560px;
+  background:radial-gradient(circle at 35% 35%,rgba(255,255,255,.20),rgba(255,255,255,0) 70%);border-radius:50%;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.hero h1{font-size:clamp(1.5rem,3.4vw,2.35rem);line-height:1.32;margin:0 0 .8rem;font-weight:800;}
+.hero .lede{font-size:clamp(.98rem,1.3vw,1.08rem);color:#e6f4f5;margin:0 0 1.4rem;max-width:56ch;}
+.badge{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);color:#eafafb;
+  padding:.22rem .72rem;border-radius:999px;font-size:.8rem;margin-bottom:.9rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.68rem 1.25rem;border-radius:11px;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(201,106,75,.35);}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;text-decoration:none;background:#b85a3d;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;text-decoration:none;}
+.hero-figure{
+  border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.35);
+  box-shadow:0 18px 46px rgba(6,32,36,.38);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{font-size:.78rem;background:rgba(6,32,36,.55);color:#d9f0f2;padding:.5rem .8rem;}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.section-head{max-width:64ch;margin-bottom:1.8rem;}
+.kicker{color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:.12em;text-transform:uppercase;}
+h2{font-size:clamp(1.24rem,2.3vw,1.72rem);line-height:1.38;margin:.3rem 0 .6rem;color:var(--brand-dark);}
+h3{font-size:clamp(1.02rem,1.5vw,1.18rem);margin:.2rem 0 .5rem;color:var(--brand-dark);}
+p{margin:.55rem 0;color:var(--ink-soft);}
+.alt-bg{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;align-items:start;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 2px 10px rgba(18,70,77,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d6d9;}
+.card h3{margin-top:.4rem;}
+.card .num{
+  width:2.1rem;height:2.1rem;border-radius:9px;background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;font-size:.92rem;
+}
+.card figure{margin:0 0 .9rem;border-radius:11px;overflow:hidden;}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .45s;}
+.card:hover figure img{transform:scale(1.05);}
+
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.4rem;}
+.tag-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.34rem .82rem;border-radius:999px;font-size:.85rem;cursor:pointer;transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+
+.list-filter{list-style:none;padding:0;margin:0;display:grid;gap:.85rem;}
+.item{
+  background:var(--white);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1rem 1.15rem;transition:box-shadow .2s,border-color .2s;
+}
+.item:hover{box-shadow:var(--shadow);border-left-color:var(--accent);}
+.item .meta{font-size:.8rem;color:#7b8f93;margin-bottom:.25rem;}
+.item h3{margin:0 0 .3rem;}
+.item.hidden{display:none;}
+.empty-tip{color:var(--ink-soft);font-size:.92rem;padding:.8rem 0;display:none;}
+.empty-tip.show{display:block;}
+
+/* Interaction */
+.interact{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:.7rem;}
+.mini-btn{
+  font-size:.82rem;padding:.3rem .72rem;border-radius:9px;border:1px solid var(--line);
+  background:var(--bg);color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--white);}
+.mini-btn[aria-pressed="true"]{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:700;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;}
+details{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.2rem .4rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:#a9cdd1;box-shadow:0 4px 16px rgba(18,70,77,.07);}
+details summary{
+  cursor:pointer;padding:.8rem .8rem;font-weight:700;color:var(--brand-dark);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details summary::-webkit-details-marker{display:none;}
+details summary::after{content:"+";color:var(--accent);font-size:1.2rem;line-height:1;flex:none;}
+details[open] summary::after{content:"–";}
+details .answer{padding:0 .8rem .95rem;}
+
+/* Info strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.stat{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center;}
+.stat strong{display:block;font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.84rem;color:var(--ink-soft);}
+
+/* Table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--white);}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.92rem;}
+th,td{padding:.78rem 1rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;white-space:nowrap;}
+tbody tr:hover{background:#fbfefe;}
+tbody tr:last-child td{border-bottom:none;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#12464d,#1f6f78);color:#fff;border-radius:20px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.4rem;align-items:center;
+}
+.cta h2{color:#fff;}
+.cta p{color:#dff0f1;}
+.cta .btn-ghost{border-color:rgba(255,255,255,.6);}
+
+/* Footer */
+.site-footer{background:#0e3238;color:#b9d5d8;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#e8f6f7;font-size:1rem;margin-top:0;}
+.site-footer a{color:#b9d5d8;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;font-size:.9rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* Toast & back-top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);z-index:90;transition:transform .3s ease;max-width:90vw;
+}
+.toast.show{transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:80;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:var(--white);color:var(--brand-dark);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;z-index:100;display:none;place-items:center;
+  background:rgba(8,30,34,.55);padding:1.2rem;
+}
+.modal.show{display:grid;}
+.modal-box{
+  background:var(--white);border-radius:16px;max-width:560px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.32);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin-top:0;}
+.modal-close{background:none;border:1px solid var(--line);border-radius:9px;padding:.32rem .8rem;cursor:pointer;color:var(--ink-soft);}
+.modal-close:hover{border-color:var(--brand);color:var(--brand-dark);}
+.form-row{display:grid;gap:.75rem;margin-top:.9rem;}
+.form-row label{font-size:.86rem;font-weight:700;color:var(--brand-dark);}
+.form-row input,.form-row textarea,.form-row select{
+  width:100%;padding:.6rem .75rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;color:var(--ink);background:var(--bg);
+}
+.form-row input:focus,.form-row textarea:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;max-width:640px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--white);
+    border-bottom:1px solid var(--line);box-shadow:0 12px 26px rgba(18,70,77,.12);
+    display:none;padding:.6rem .8rem 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.1rem;}
+  .main-nav a{padding:.62rem .7rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .header-inner{position:relative;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.org/#website",
+      "url":"https://example.org/",
+      "name":"生殖健康手术护理说明",
+      "description":"解析某些手术需要护士给患者手淫的临床背景、护理规范、伦理边界与患者知情同意要点。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.org/#org",
+      "name":"生殖健康手术护理说明",
+      "url":"https://example.org/",
+      "logo":"https://example.org/logo.png",
+      "areaServed":"CN"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://example.org/#faq",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"术前辅助是否必须由护士执行？",
+          "acceptedAnswer":{"@type":"Answer","text":"通常在医生评估后，由具备资质的护理人员在诊疗场所内按规范流程执行，并留存知情同意与操作记录。"}
+        },
+        {
+          "@type":"Question",
+          "name":"患者可以拒绝吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"患者在任何环节都可以拒绝或暂停，医护人员必须尊重拒绝意愿并说明替代方案。"}
+        },
+        {
+          "@type":"Question",
+          "name":"操作过程如何保护隐私？",
+          "acceptedAnswer":{"@type":"Answer","text":"通过独立空间、遮挡措施、限制在场人员、规范记录保存等方式保护隐私。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="生殖健康手术护理说明 首页">
+      <span class="dot" aria-hidden="true"></span>生殖健康手术护理说明
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#overview">临床背景</a></li>
+        <li><a href="#process">护理流程</a></li>
+        <li><a href="#ethics">伦理边界</a></li>
+        <li><a href="#consent">知情同意</a></li>
+        <li><a href="#issues">常见问题</a></li>
+        <li><a href="#register">咨询登记</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">护理规范 · 伦理讨论 · 患者权益</span>
+        <h1>某些手术需要护士给患者手淫：术前术后辅助的临床背景与规范</h1>
+        <p class="lede">这份页面围绕“某些手术需要护士给患者手淫”这一临床现象，梳理其在特定泌尿生殖与生殖健康手术中的适用背景、护理操作流程、伦理边界和知情同意要点，帮助患者、家属与护理人员更清晰地理解规范与权益。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#process">查看护理流程</a>
+          <a class="btn btn-ghost" href="#ethics">了解伦理边界</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=900&q=70"
+             alt="医护人员在准备区域内核对手术护理记录与知情同意文件" width="900" height="675" loading="lazy">
+        <figcaption>手术护理准备的规范核对，是任何辅助操作的前提。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Clinical Background</div>
+        <h2>为什么会出现“某些手术需要护士给患者手淫”的情况</h2>
+        <p>在泌尿外科、生殖医学与部分功能重建手术中，患者需要在特定时间点完成取精、排空或功能评估。对无法自行完成的患者，医疗团队会在严格评估后安排辅助，这类操作属于医疗护理的一部分，而不是私人行为。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>时间窗口约束</h3>
+          <p>取精样本质量与取精时间密切相关，部分手术或实验室流程对采集时间有严格窗口要求，错过窗口可能影响后续胚胎培养或检验结果。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>身体条件限制</h3>
+          <p>部分患者因脊髓损伤、术后疼痛、肢体活动受限等原因，无法独立完成采集，需要护理人员在旁协助并提供必要的技术指导。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>功能评估需要</h3>
+          <p>部分手术前后的功能评估需要标准化的刺激与反应记录，护理人员按流程执行，有助于医生获得可靠、可比较的评估依据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Nursing Process</div>
+        <h2>护理流程：从评估到记录的关键环节</h2>
+        <p>规范的辅助操作通常遵循“评估—告知—准备—执行—记录—观察”的闭环。每一步都有明确的责任人与留痕要求，既保护患者，也保护护理人员。</p>
+      </div>
+      <div class="grid-2">
+        <figure style="margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);">
+          <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1000&q=70"
+               alt="护理人员在独立空间内核对操作流程与患者隐私保护措施" width="1000" height="667" loading="lazy">
+        </figure>
+        <div>
+          <article class="card" style="margin-bottom:1rem;">
+            <h3>评估与分流</h3>
+            <p>由医生先明确是否需要辅助、由谁执行、在何地执行。护理人员核对患者身份、术式、过敏史、当天禁食医嘱及心理状态，必要时请家属回避。</p>
+          </article>
+          <article class="card" style="margin-bottom:1rem;">
+            <h3>隐私与知情告知</h3>
+            <p>在独立、可锁闭的空间进行，提前说明操作目的、方式、可能的不适和可随时中止的权利。禁止录音录像，减少无关人员在场的暴露。</p>
+          </article>
+          <article class="card">
+            <h3>执行与记录</h3>
+            <p>严格按医嘱与流程执行，注意手卫生、器械与润滑用品的一次性使用。完成后即时记录时间、方式、患者反应与异常情况。</p>
+          </article>
+        </div>
+      </div>
+      <div class="stats" style="margin-top:1.8rem;">
+        <div class="stat"><strong>4</strong><span>核心流程环节</span></div>
+        <div class="stat"><strong>2</strong><span>人以上共同在场核对</span></div>
+        <div class="stat"><strong>100%</strong><span>知情同意留痕要求</span></div>
+        <div class="stat"><strong>0</strong><span>无关影像记录</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ethics">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Ethics &amp; Boundaries</div>
+        <h2>伦理边界：医疗行为与个人意志的界线</h2>
+        <p>围绕“某些手术需要护士给患者手淫”的讨论，最核心的是边界意识。任何操作都必须同时满足医疗必要性、患者知情同意与隐私保护三个条件，缺一不可。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="caption-side:top;text-align:left;padding:.8rem 1rem;color:var(--ink-soft);font-size:.88rem;">
+            操作边界速查表：合规要点与风险提示
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">维度</th>
+              <th scope="col">合规做法</th>
+              <th scope="col">需要避免的情形</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>医疗必要性</td>
+              <td>有明确医嘱与临床指征，记录在病程中</td>
+              <td>无医嘱、临时起意、为方便流程而随意安排</td>
+            </tr>
+            <tr>
+              <td>患者同意</td>
+              <td>书面知情同意，允许随时暂停或撤回</td>
+              <td>以“规定如此”施压，或忽略患者的犹豫与拒绝</td>
+            </tr>
+            <tr>
+              <td>隐私保护</td>
+              <td>独立空间、遮挡、限制在场人员、信息加密</td>
+              <td>门外无遮挡、无关人员旁观、私自拍照录像</td>
+            </tr>
+            <tr>
+              <td>人员资质</td>
+              <td>由具备资质的护理人员执行，必要时双人在场</td>
+              <td>实习人员独立操作、非护理岗位人员代办</td>
+            </tr>
+            <tr>
+              <td>记录留痕</td>
+              <td>时间、方式、反应、异常处理完整记录</td>
+              <td>口头交代、事后补记、记录内容含糊</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="interact" style="margin-top:1rem;">
+        <button class="mini-btn" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+        <button class="mini-btn" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="mini-btn" id="copyBtn">🔗 复制链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="consent">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Informed Consent</div>
+        <h2>知情同意：患者需要知道什么、可以要求什么</h2>
+        <p>知情同意不是一张签字的纸，而是一次完整沟通。针对术前辅助这类敏感操作，患者有权了解每一个细节，并提出自己的顾虑。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>可以要求说明</h3>
+          <p>操作目的、执行人身份与资质、大致时长、可能的不适与风险、替代方案，以及如果不执行会对手术安排产生什么影响。</p>
+        </article>
+        <article class="card">
+          <h3>可以要求隐私</h3>
+          <p>独立空间、拉帘遮挡、只保留必要的一名护理人员、拒绝无关人员在场，以及要求不在非必要场合讨论个人情况。</p>
+        </article>
+        <article class="card">
+          <h3>可以要求暂停</h3>
+          <p>任何时刻感到不适、紧张或不愿继续，都可以明确表达“暂停”，护理人员应停止操作并记录，另行安排评估。</p>
+        </article>
+      </div>
+      <div class="grid-2" style="margin-top:1.4rem;">
+        <div>
+          <h3>沟通中的三个提问模板</h3>
+          <p>“这一步是谁来执行？他/她的岗位和资质是什么？”</p>
+          <p>“如果我现在不想继续，会影响今天的手术安排吗？有哪些替代方式？”</p>
+          <p>“我的记录会保存多久？哪些人可以看到？”</p>
+        </div>
+        <figure style="margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);">
+          <img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=1000&q=70"
+               alt="医生与患者在诊室中就手术前辅助流程进行面对面沟通" width="1000" height="667" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Topics</div>
+        <h2>主题筛选：按关注方向浏览说明要点</h2>
+        <p>点击标签可筛选下方的说明条目，便于按术前、术中、术后和权益保障等方向快速定位。</p>
+      </div>
+      <div class="tags" role="group" aria-label="主题筛选">
+        <button class="tag-btn active" data-tag="all">全部</button>
+        <button class="tag-btn" data-tag="术前">术前准备</button>
+        <button class="tag-btn" data-tag="术中">术中配合</button>
+        <button class="tag-btn" data-tag="术后">术后观察</button>
+        <button class="tag-btn" data-tag="权益">患者权益</button>
+      </div>
+      <ul class="list-filter" id="topicList">
+        <li class="item" data-tag="术前">
+          <div class="meta">术前准备 · 更新于 2026/12</div>
+          <h3>术前评估由谁发起</h3>
+          <p>是否需要在手术前安排辅助操作，一般由主刀医生结合术式与检查需求判断，并在病程中写明指征。护理团队收到医嘱后完成核对与预约。</p>
+        </li>
+        <li class="item" data-tag="术前">
+          <div class="meta">术前准备 · 更新于 2026/12</div>
+          <h3>时间安排与空腹要求</h3>
+          <p>若当天涉及麻醉，需严格遵守禁食禁饮医嘱。护理人员会提前确认时间窗口，避免与麻醉准备冲突。</p>
+        </li>
+        <li class="item" data-tag="术中">
+          <div class="meta">术中配合 · 更新于 2026/12</div>
+          <h3>双人核对与身份确认</h3>
+          <p>操作前核对姓名、住院号与当日术式，确认无误后开始。必要时安排第二名护理人员在场，增强安全性。</p>
+        </li>
+        <li class="item" data-tag="术后">
+          <div class="meta">术后观察 · 更新于 2026/12</div>
+          <h3>术后不适与异常反馈</h3>
+          <p>如出现明显疼痛、出血、头晕等不适，应及时告知护理人员，由医生评估是否需要调整后续安排。</p>
+        </li>
+        <li class="item" data-tag="权益">
+          <div class="meta">患者权益 · 更新于 2026/12</div>
+          <h3>投诉与反馈渠道</h3>
+          <p>对操作过程有疑问或不满，可通过病区护士长、医务科或患者服务部门反馈，相关部门应在合理时限内回应。</p>
+        </li>
+        <li class="item" data-tag="权益">
+          <div class="meta">患者权益 · 更新于 2026/12</div>
+          <h3>隐私信息的保存与查阅</h3>
+          <p>相关记录按病历管理规定保存，仅限诊疗相关人员按权限查阅，患者本人可依法申请复印。</p>
+        </li>
+      </ul>
+      <p class="empty-tip" id="emptyTip">当前筛选条件下暂无条目，请切换其他标签。</p>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="issues">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>常见问题解答</h2>
+        <p>下列问题来自患者与家属的高频询问，回答以护理规范与知情同意原则为基础。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>术前辅助是否必须由护士执行？</summary>
+          <div class="answer"><p>通常在医生评估后，由具备资质的护理人员在诊疗场所内按规范流程执行，并留存知情同意与操作记录。具体分工以所在医疗机构制度为准。</p></div>
+        </details>
+        <details>
+          <summary>患者可以拒绝吗？</summary>
+          <div class="answer"><p>可以。患者在任何环节都可以拒绝或暂停，医护人员必须尊重拒绝意愿并说明替代方案，不能以任何方式强制。</p></div>
+        </details>
+        <details>
+          <summary>操作过程如何保护隐私？</summary>
+          <div class="answer"><p>通过独立空间、遮挡措施、限制在场人员、规范记录保存等方式保护隐私。患者可主动要求减少陪同人员。</p></div>
+        </details>
+        <details>
+          <summary>家属可以陪同吗？</summary>
+          <div class="answer"><p>是否陪同由患者本人决定，同时需考虑诊疗空间与操作安全。多数情况下建议在操作前完成家属沟通，操作时仅保留必要人员。</p></div>
+        </details>
+        <details>
+          <summary>如果护理人员操作不当怎么办？</summary>
+          <div class="answer"><p>应立即向病区护士长或医务部门反映，要求记录事件经过并给出处理意见。患者可依法主张自身权益。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="register">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>需要进一步了解术前护理安排？</h2>
+          <p>填写简要信息，我们会在工作日内联系你，提供关于术前评估、知情同意与隐私保护的说明材料，帮助你提前做好准备。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.7rem;">
+          <button class="btn btn-primary" id="openModal" type="button">打开咨询登记</button>
+          <a class="btn btn-ghost" href="#overview">返回临床背景</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>生殖健康手术护理说明</h3>
+        <p>本页面围绕“某些手术需要护士给患者手淫”这一主题，整理临床背景、护理流程、伦理边界与知情同意要点，内容仅供健康科普参考，具体诊疗安排请以面诊医嘱为准。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">临床背景</a></li>
+          <li><a href="#process">护理流程</a></li>
+          <li><a href="#ethics">伦理边界</a></li>
+          <li><a href="#consent">知情同意</a></li>
+          <li><a href="#issues">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关关键词</h3>
+        <ul>
+          <li>某些手术需要护士给患者手淫</li>
+          <li>运动神经元疾病</li>
+          <li>共济失调</li>
+          <li>多系统萎缩</li>
+          <li>神经退行性疾病</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 生殖健康手术护理说明 · 内容更新于 2026/12/03</span>
+      <span>健康科普 · 请遵医嘱</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;">
+      <h3 id="modalTitle">咨询登记</h3>
+      <button class="modal-close" id="closeModal" type="button">关闭</button>
+    </div>
+    <p>提交后我们会通过预留联系方式与您确认沟通时间，信息仅用于本次咨询。</p>
+    <form id="regForm">
+      <div class="form-row">
+        <label for="fname">称呼</label>
+        <input id="fname" name="fname" type="text" required placeholder="请输入您的称呼">
+      </div>
+      <div class="form-row">
+        <label for="ftel">联系电话</label>
+        <input id="ftel" name="ftel" type="tel" required placeholder="请输入手机号码">
+      </div>
+      <div class="form-row">
+        <label for="ftopic">关注方向</label>
+        <select id="ftopic" name="ftopic">
+          <option>术前评估与准备</option>
+          <option>知情同意与隐私保护</option>
+          <option>护理流程与记录</option>
+          <option>投诉与反馈渠道</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="fnote">补充说明</label>
+        <textarea id="fnote" name="fnote" rows="3" placeholder="可简要描述您的疑问"></textarea>
+      </div>
+      <div style="display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap;">
+        <button class="btn btn-primary" type="submit">提交登记</button>
+        <button class="btn btn-ghost" type="button" id="cancelModal" style="color:var(--brand-dark);border-color:var(--line);background:var(--bg);">暂不提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '关闭' : '菜单';
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      });
+    });
+  }
+
+  /* Tag filter */
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var items = document.querySelectorAll('#topicList .item');
+  var emptyTip = document.getElementById('emptyTip');
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var tag = btn.getAttribute('data-tag');
+      var visible = 0;
+      items.forEach(function(li){
+        var match = (tag === 'all') || (li.getAttribute('data-tag') === tag);
+        li.classList.toggle('hidden', !match);
+        if(match) visible++;
+      });
+      if(emptyTip) emptyTip.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* Like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  if(likeBtn && likeCount){
+    likeBtn.addEventListener('click', function(){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(likeCount.textContent, 10) || 0;
+      if(pressed){
+        likeBtn.setAttribute('aria-pressed','false');
+        likeCount.textContent = n - 1;
+        likeBtn.innerHTML = '👍 有用 <span id="likeCount">' + (n - 1) + '</span>';
+      }else{
+        likeBtn.setAttribute('aria-pressed','true');
+        likeCount.textContent = n + 1;
+        likeBtn.innerHTML = '👍 已赞 <span id="likeCount">' + (n + 1) + '</span>';
+      }
+      likeCount = document.querySelector('#likeBtn #likeCount');
+    });
+  }
+
+  /* Favorite toggle */
+  var favBtn = document.getElementById('favBtn');
+  if(favBtn){
+    favBtn.addEventListener('click', function(){
+      var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      favBtn.textContent = pressed ? '☆ 收藏本页' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  }
+
+  /* Copy link */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var link = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('页面链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('请手动复制地址栏链接');
+      }
+    });
+  }
+
+  /* Back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(!backTop) return;
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  if(backTop){
+    backTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* Modal */
+  var modal = document.getElementById('modal');
+  var openModal = document.getElementById('openModal');
+  var closeModal = document.getElementById('closeModal');
+  var cancelModal = document.getElementById('cancelModal');
+  var regForm = document.getElementById('regForm');
+  function openModalFn(){
+    if(modal){ modal.classList.add('show'); document.body.style.overflow = 'hidden'; }
+    var firstInput = document.getElementById('fname');
+    if(firstInput) firstInput.focus();
+  }
+  function closeModalFn(){
+    if(modal){ modal.classList.remove('show'); document.body.style.overflow = ''; }
+  }
+  if(openModal) openModal.addEventListener('click', openModalFn);
+  if(closeModal) closeModal.addEventListener('click', closeModalFn);
+  if(cancelModal) cancelModal.addEventListener('click', closeModalFn);
+  if(modal){
+    modal.addEventListener('click', function(e){
+      if(e.target === modal) closeModalFn();
+    });
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal && modal.classList.contains('show')) closeModalFn();
+  });
+  if(regForm){
+    regForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeModalFn();
+      regForm.reset();
+      showToast('登记已提交，我们将在工作日联系你');
+    });
+  }
+
+  /* Nav active state */
+  var navLinks = document.querySelectorAll('#mainNav a');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
