@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>戳桃子流牛奶_桃子牛奶饮品做法_夏日桃味饮品品牌</title>
+<meta name="description" content="戳桃子流牛奶是一杯夏日现制桃味牛奶饮品。我们坚持鲜果现戳、低温鲜奶、当日现做，带你了解戳桃子流牛奶的做法、风味与门店体验。">
+<meta name="keywords" content="戳桃子流牛奶,桃子牛奶饮品,夏日桃味饮品,鲜果牛奶,桃桃牛奶">
+<link rel="canonical" href="https://www.taozi-niunai.example/">
+<meta property="og:title" content="戳桃子流牛奶_桃子牛奶饮品做法_夏日桃味饮品品牌">
+<meta property="og:description" content="鲜桃现戳，奶香流动。了解戳桃子流牛奶的选果、做法与风味，感受夏日里一口桃香与鲜奶的相遇。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --peach:#f2788c;
+    --peach-deep:#d9536b;
+    --peach-soft:#fde4e8;
+    --milk:#fffaf6;
+    --ink:#3a2f3c;
+    --ink-soft:#6b5c6d;
+    --leaf:#4f8a6b;
+    --line:#f0d9de;
+    --shadow:0 12px 30px rgba(217,83,107,.14);
+    --radius:18px;
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--milk);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{line-height:1.3;margin:0}
+  .wrap{width:92%;max-width:var(--max);margin:0 auto}
+  .btn{
+    display:inline-block;padding:.7em 1.5em;border-radius:999px;
+    background:var(--peach);color:#fff;font-weight:600;border:none;
+    cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s;
+    box-shadow:0 6px 16px rgba(242,120,140,.32);
+  }
+  .btn:hover{background:var(--peach-deep);transform:translateY(-2px)}
+  .btn:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+  .btn.ghost{background:transparent;color:var(--peach-deep);border:2px solid var(--peach);box-shadow:none}
+  .btn.ghost:hover{background:var(--peach-soft);color:var(--peach-deep)}
+
+  /* ---------- 头部导航 ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,250,246,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--peach-deep)}
+  .logo .dot{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#fff 0 18%,var(--peach) 19% 100%);box-shadow:inset -3px -4px 8px rgba(217,83,107,.5)}
+  nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;font-size:.95rem}
+  nav.main a{padding:.35rem .2rem;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+  nav.main a:hover,nav.main a:focus-visible{color:var(--peach-deep);border-color:var(--peach)}
+  .nav-actions{display:flex;align-items:center;gap:.6rem}
+  .search-box{position:relative;display:flex;align-items:center}
+  .search-box input{
+    width:170px;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+    background:#fff;font-size:.9rem;color:var(--ink);transition:width .25s,border-color .25s;
+  }
+  .search-box input:focus{outline:none;border-color:var(--peach);width:210px}
+  .menu-toggle{display:none;background:none;border:none;font-size:1.5rem;color:var(--peach-deep);cursor:pointer;padding:.2rem .4rem}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(135deg,#fff5f6 0%,#ffeef1 45%,#fdf6ef 100%);
+    padding:4.5rem 0 4rem;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+    background:radial-gradient(circle at 40% 35%,rgba(242,120,140,.22),transparent 65%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;position:relative;z-index:1}
+  .hero h1{font-size:2.5rem;letter-spacing:.5px}
+  .hero h1 span{color:var(--peach-deep)}
+  .hero .lead{margin:1.1rem 0 1.6rem;color:var(--ink-soft);font-size:1.05rem}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .9rem;font-size:.85rem;color:var(--peach-deep);box-shadow:0 3px 10px rgba(217,83,107,.08)}
+  .hero-art{position:relative}
+  .hero-art img{border-radius:26px;box-shadow:var(--shadow)}
+  .float-tag{
+    position:absolute;background:#fff;border-radius:14px;padding:.55rem .9rem;font-size:.82rem;
+    box-shadow:var(--shadow);color:var(--peach-deep);font-weight:600;
+  }
+  .float-tag.t1{top:12%;left:-6%;animation:bob 5s ease-in-out infinite}
+  .float-tag.t2{bottom:10%;right:-4%;animation:bob 6s ease-in-out infinite reverse}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+  @media (prefers-reduced-motion:reduce){.float-tag{animation:none}}
+
+  /* ---------- 通用 section ---------- */
+  section{padding:3.6rem 0}
+  .sec-head{max-width:760px;margin:0 auto 2.2rem;text-align:center}
+  .sec-head h2{font-size:1.75rem;color:var(--ink)}
+  .sec-head h2 em{color:var(--peach-deep);font-style:normal}
+  .sec-head p{color:var(--ink-soft);margin:.7rem 0 0;font-size:.98rem}
+  .eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--peach-deep);font-weight:700;margin-bottom:.5rem}
+
+  /* ---------- 产品卡片 ---------- */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .card{
+    background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+  .card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .card-body{padding:1.1rem 1.15rem 1.3rem;flex:1;display:flex;flex-direction:column}
+  .card-body h3{font-size:1.1rem;color:var(--peach-deep)}
+  .card-body p{font-size:.92rem;color:var(--ink-soft);margin:.5rem 0 .9rem;flex:1}
+  .card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.85rem}
+  .price{color:var(--peach-deep);font-weight:700}
+  .likes{
+    display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+    background:#fff;border-radius:999px;padding:.25rem .7rem;cursor:pointer;color:var(--ink-soft);
+    font-size:.82rem;transition:background .2s,color .2s,border-color .2s;
+  }
+  .likes:hover{border-color:var(--peach);color:var(--peach-deep)}
+  .likes.active{background:var(--peach-soft);color:var(--peach-deep);border-color:var(--peach)}
+
+  /* ---------- 做法步骤 ---------- */
+  .steps{
+    background:linear-gradient(180deg,#fff 0%,#fff7f4 100%);
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  }
+  .step-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+  .step{background:#fff;border-radius:var(--radius);padding:1.4rem 1.2rem;border:1px solid var(--line);position:relative}
+  .step::before{
+    counter-increment:step;content:counter(step);
+    position:absolute;top:-14px;left:1.2rem;width:30px;height:30px;border-radius:50%;
+    background:var(--peach);color:#fff;font-weight:700;display:grid;place-items:center;font-size:.9rem;
+    box-shadow:0 4px 10px rgba(242,120,140,.4);
+  }
+  .step h3{font-size:1rem;margin-top:.4rem;color:var(--peach-deep)}
+  .step p{font-size:.9rem;color:var(--ink-soft);margin:.5rem 0 0}
+
+  /* ---------- 视频/图文双栏 ---------- */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+  .split h2{font-size:1.6rem;margin-bottom:.9rem}
+  .split p{color:var(--ink-soft);margin:.6rem 0}
+  .quote{
+    border-left:4px solid var(--peach);background:var(--peach-soft);
+    padding:.9rem 1.1rem;border-radius:0 12px 12px 0;color:var(--peach-deep);
+    font-size:.95rem;margin:1rem 0;
+  }
+
+  /* ---------- 卡片流带收藏 ---------- */
+  .note-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .note{background:#fff;border-radius:var(--radius);padding:1.3rem 1.2rem;border:1px solid var(--line);display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s}
+  .note:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+  .note .tag{font-size:.75rem;background:var(--peach-soft);color:var(--peach-deep);padding:.18rem .6rem;border-radius:999px;align-self:flex-start;margin-bottom:.7rem;font-weight:600}
+  .note h3{font-size:1.02rem;margin-bottom:.5rem}
+  .note p{font-size:.9rem;color:var(--ink-soft);flex:1}
+  .note-foot{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;font-size:.82rem}
+  .fav{
+    background:none;border:1px solid var(--line);border-radius:999px;padding:.25rem .75rem;
+    cursor:pointer;color:var(--ink-soft);transition:all .2s;font-size:.8rem;
+  }
+  .fav:hover{border-color:var(--peach);color:var(--peach-deep)}
+  .fav.active{background:var(--peach);border-color:var(--peach);color:#fff}
+
+  /* ---------- FAQ ---------- */
+  .faq{max-width:820px;margin:0 auto}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.9rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;
+    font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;
+    justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq-q:hover{color:var(--peach-deep)}
+  .faq-q:focus-visible{outline:3px solid var(--leaf);outline-offset:-3px}
+  .faq-q .arrow{transition:transform .3s;color:var(--peach-deep);font-size:1.1rem;flex-shrink:0}
+  .faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--ink-soft);font-size:.94rem}
+  .faq-a p{margin:0;padding:0 1.2rem 1.15rem}
+
+  /* ---------- 门店/合作 ---------- */
+  .shop-band{
+    background:linear-gradient(120deg,#4f8a6b 0%,#3f7359 100%);color:#fff;
+    border-radius:24px;padding:2.6rem 2rem;display:grid;grid-template-columns:1.2fr .8fr;
+    gap:2rem;align-items:center;
+  }
+  .shop-band h2{color:#fff;font-size:1.6rem;margin-bottom:.7rem}
+  .shop-band p{color:#e7f2ea;font-size:.95rem;margin:.4rem 0}
+  .shop-band .btn{background:#fff;color:#3f7359;box-shadow:none}
+  .shop-band .btn:hover{background:#f2faf5}
+
+  /* ---------- 订阅/投稿 ---------- */
+  .subscribe{text-align:center;max-width:640px;margin:0 auto}
+  .sub-form{display:flex;gap:.7rem;margin-top:1.4rem;flex-wrap:wrap;justify-content:center}
+  .sub-form input{
+    flex:1;min-width:220px;padding:.8em 1.1em;border-radius:999px;border:1px solid var(--line);
+    font-size:.95rem;background:#fff;color:var(--ink);
+  }
+  .sub-form input:focus{outline:none;border-color:var(--peach)}
+  .sub-msg{font-size:.88rem;color:var(--leaf);min-height:1.4em;margin-top:.7rem}
+
+  /* ---------- 页脚 ---------- */
+  footer.site{
+    background:#2f2632;color:#d9cddd;padding:3rem 0 1.6rem;margin-top:2rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+  footer .logo{color:#ffd3dc;margin-bottom:.8rem}
+  footer h3{font-size:1rem;color:#fff;margin-bottom:.8rem}
+  footer ul{list-style:none;padding:0;margin:0;font-size:.88rem}
+  footer li{margin:.4rem 0}
+  footer a:hover{color:#ffd3dc}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem;font-size:.8rem;color:#a99cae;
+  }
+  .share-link{background:none;border:none;color:#ffd3dc;cursor:pointer;font-size:.85rem;padding:0;text-decoration:underline}
+
+  /* ---------- 回到顶部 & Toast ---------- */
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    border:none;background:var(--peach);color:#fff;font-size:1.2rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{transform:translateY(-3px);background:var(--peach-deep)}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#3a2f3c;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;box-shadow:var(--shadow);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:1024px){
+    .hero h1{font-size:2.1rem}
+    .grid-3,.note-grid{grid-template-columns:repeat(2,1fr)}
+    .step-list{grid-template-columns:repeat(2,1fr);row-gap:1.6rem}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .split{gap:1.6rem}
+  }
+  @media (max-width:768px){
+    .nav-inner{padding:.7rem 0}
+    nav.main{
+      display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+      border-bottom:1px solid var(--line);box-shadow:0 12px 20px rgba(58,47,60,.08);
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:0;padding:.6rem 0}
+    nav.main a{display:block;padding:.8rem 6%;border-bottom:1px solid var(--line)}
+    nav.main a:last-child{border-bottom:none}
+    .menu-toggle{display:block}
+    .search-box input{width:120px}
+    .search-box input:focus{width:150px}
+    .hero{padding:2.8rem 0}
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+    .hero h1{font-size:1.8rem}
+    .hero-art{margin-top:.5rem}
+    .float-tag.t1{left:2%}
+    .float-tag.t2{right:2%}
+    .grid-3,.note-grid{grid-template-columns:1fr}
+    .split{grid-template-columns:1fr}
+    .shop-band{grid-template-columns:1fr;padding:2rem 1.4rem;text-align:center}
+    .foot-grid{grid-template-columns:1fr}
+    section{padding:2.6rem 0}
+  }
+  @media (max-width:480px){
+    .step-list{grid-template-columns:1fr}
+    .hero h1{font-size:1.55rem}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo" aria-label="戳桃子流牛奶 首页">
+      <span class="dot" aria-hidden="true"></span>戳桃子流牛奶
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#flavor">风味档案</a></li>
+        <li><a href="#menu">桃味菜单</a></li>
+        <li><a href="#howto">现戳做法</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#notes">桃味手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <label for="siteSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索桃味内容</label>
+        <input type="search" id="siteSearch" placeholder="搜索桃味…" autocomplete="off">
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">鲜 果 · 鲜 奶 · 现 戳</span>
+        <h1 id="hero-title">一杯<span>戳桃子流牛奶</span><br>把夏天戳进鲜奶里</h1>
+        <p class="lead">戳桃子流牛奶，是我们对桃味饮品最直白的一次表达：整颗水蜜桃当场戳开，果肉与果汁一起落下，再注入低温鲜牛奶。桃香先到，奶香随后，喝下去的每一口都带着流动的果粒感。</p>
+        <div class="hero-badges">
+          <span class="chip">当日鲜桃</span>
+          <span class="chip">低温鲜奶</span>
+          <span class="chip">现点现戳</span>
+          <span class="chip">不添加香精</span>
+        </div>
+        <a href="#menu" class="btn">看看桃味菜单</a>
+        <a href="#howto" class="btn ghost" style="margin-left:.6rem">学现戳做法</a>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=900&q=80" alt="一杯戳桃子流牛奶，桃肉与鲜奶分层清晰" width="900" height="675" loading="eager">
+        <span class="float-tag t1">桃肉现戳 · 果香自然</span>
+        <span class="float-tag t2">鲜奶低温 · 口感顺滑</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 风味档案 -->
+  <section id="flavor" aria-labelledby="flavor-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FLAVOR PROFILE</span>
+        <h2 id="flavor-title">戳桃子流牛奶的<em>风味档案</em></h2>
+        <p>一支桃味饮品好在哪，先看它敢不敢让人尝出桃子本身的性格。戳桃子流牛奶的风味，可以拆成三个层次来读。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1629828874514-c1e2c0f2c8f5?auto=format&fit=crop&w=800&q=80" alt="成熟水蜜桃切面，果肉呈现柔和的桃粉色" loading="lazy">
+          <div class="card-body">
+            <h3>前调 · 桃香破口</h3>
+            <p>水蜜桃被戳开的瞬间，果香最先冲出杯口。我们选择八成熟以上的软桃，果肉纤维细，汁水足，入口先是一阵清爽的桃香，不带尖锐的酸甜刺激。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=800&q=80" alt="低温鲜牛奶倒入杯中，奶液细腻顺滑" loading="lazy">
+          <div class="card-body">
+            <h3>中调 · 奶香包裹</h3>
+            <p>鲜牛奶在低温状态下注入，奶香温和不抢戏。桃汁与奶液在杯中缓慢交融，形成自然的粉白渐变，口感从清到厚，过渡得很顺。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=800&q=80" alt="戳桃子流牛奶杯底沉着的桃肉果粒" loading="lazy">
+          <div class="card-body">
+            <h3>尾调 · 果粒留香</h3>
+            <p>喝完最后一口，杯底还留着细碎桃肉和淡淡果香。我们刻意保留果粒感，不把它打成完全顺滑的糊状，让嘴巴记得这是一颗真正的桃子。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 桃味菜单 -->
+  <section id="menu" aria-labelledby="menu-title" style="background:linear-gradient(180deg,#fff8f6,#fffaf6)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">PEACH MENU</span>
+        <h2 id="menu-title">夏日<em>桃味菜单</em></h2>
+        <p>围绕戳桃子流牛奶，我们把桃子的不同面向做成几杯可以点的饮品。喜欢清爽、喜欢浓郁、喜欢嚼感，都能找到对应的一杯。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=800&q=80" alt="经典戳桃子流牛奶，粉色桃肉与鲜奶分层" loading="lazy">
+          <div class="card-body">
+            <h3>经典戳桃子流牛奶</h3>
+            <p>整颗水蜜桃现戳，配低温鲜牛奶，不加糖浆。桃香、奶香、果粒三件事同时到位，是店里最受欢迎的一杯。</p>
+            <div class="card-meta">
+              <span class="price">¥22</span>
+              <button class="likes" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="num">128</span> 喜欢</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=800&q=80" alt="桃桃茉莉鲜奶，茶汤清透搭配桃肉" loading="lazy">
+          <div class="card-body">
+            <h3>桃桃茉莉鲜奶</h3>
+            <p>在经典款基础上加入冷萃茉莉茶底，茶香把桃香托得更高。适合午后想喝点清爽又不失奶感的时候。</p>
+            <div class="card-meta">
+              <span class="price">¥25</span>
+              <button class="likes" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="num">96</span> 喜欢</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=800&q=80" alt="桃肉厚乳冰沙，杯壁挂着细密冰晶" loading="lazy">
+          <div class="card-body">
+            <h3>桃肉厚乳冰沙</h3>
+            <p>桃肉与厚乳一起打成细冰沙，口感更浓更绵。杯底保留一层桃肉丁，喝前摇一摇，果粒会一路浮上来。</p>
+            <div class="card-meta">
+              <span class="price">¥26</span>
+              <button class="likes" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="num">74</span> 喜欢</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1622597467836-f3285f2131b8?auto=format&fit=crop&w=800&q=80" alt="桃桃气泡饮，杯中气泡上浮，桃片漂浮" loading="lazy">
+          <div class="card-body">
+            <h3>桃桃气泡轻饮</h3>
+            <p>不喜欢奶感的客人可以选它。桃肉加气泡水，酸甜轻盈，冰感直接，是夏天最解渴的那一杯。</p>
+            <div class="card-meta">
+              <span class="price">¥18</span>
+              <button class="likes" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="num">63</span> 喜欢</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80" alt="桃味酸奶杯，顶部铺着桃肉丁" loading="lazy">
+          <div class="card-body">
+            <h3>桃肉酸奶杯</h3>
+            <p>用浓稠酸奶替换鲜牛奶，酸度更明显，桃香显得更甜。适合当早餐或轻食加餐，饱腹感也够。</p>
+            <div class="card-meta">
+              <span class="price">¥20</span>
+              <button class="likes" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="num">51</span> 喜欢</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80" alt="热桃奶杯，杯口冒着细微热气" loading="lazy">
+          <div class="card-body">
+            <h3>暖桃鲜奶（季节限定）</h3>
+            <p>天气转凉时的版本。桃肉微微煮软，鲜奶加热到入口温润，甜度低调，适合早上或夜里慢慢喝。</p>
+            <div class="card-meta">
+              <span class="price">¥23</span>
+              <button class="likes" type="button" aria-pressed="false"><span class="heart">♡</span> <span class="num">39</span> 喜欢</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 现戳做法 -->
+  <section id="howto" class="steps" aria-labelledby="howto-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">HOW TO POKE</span>
+        <h2 id="howto-title">在家做一杯<em>戳桃子流牛奶</em></h2>
+        <p>做法不复杂，关键在选桃、控温和顺序。按下面四步走，在家也能还原出接近门店的口感。</p>
+      </div>
+      <div class="step-list">
+        <article class="step">
+          <h3>选一颗好桃</h3>
+          <p>挑果皮泛红、轻按微弹的水蜜桃。太硬会涩，太软会烂。洗净后连皮切块，果皮上的颜色会让成品更好看。</p>
+        </article>
+        <article class="step">
+          <h3>把桃肉戳开</h3>
+          <p>放入杯中，用勺背或捣棒轻戳十几下。不要打成泥，保留颗粒和纤维，桃汁自然渗出即可。</p>
+        </article>
+        <article class="step">
+          <h3>加入低温鲜奶</h3>
+          <p>鲜奶提前冷藏到四度左右，沿杯壁缓慢倒入。低温能让奶香更干净，也能让分层更明显。</p>
+        </article>
+        <article class="step">
+          <h3>轻搅再入口</h3>
+          <p>喝前用吸管轻搅两三下，让桃汁与鲜奶初步融合。第一口先尝到桃香，后面才是绵长的奶味。</p>
+        </article>
+      </div>
+      <p style="text-align:center;color:var(--ink-soft);font-size:.9rem;margin-top:1.8rem">小提示：鲜奶与桃肉的比例建议控制在 2:1，甜度靠桃本身提供，尽量不加糖浆，风味会更干净。</p>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">OUR STORY</span>
+        <h2 id="story-title">为什么要把桃子<em>戳开</em></h2>
+        <p>最初只是店里一个动作：桃肉不够入味，店员顺手拿勺子戳了戳，果汁一下子涌出来。那一刻我们发现，桃子最好喝的样子，其实藏在它被轻轻弄破的瞬间。</p>
+        <p>后来这个动作被固定下来，成了出品流程里最重要的一步。我们试过机器打浆，试过提前腌制，但都不如现戳来得直接。果肉在杯里被戳开，香气才有机会真正跑出来。</p>
+        <div class="quote">“戳”不是噱头，是一种让果肉与空气、与鲜奶充分接触的方式。它让戳桃子流牛奶更像一杯现场完成的饮品，而不是提前配好的糖水。</div>
+        <p>我们把门店的桃子分时段备货，每天两次到货，卖完为止。对一颗桃子的耐心，最后都会落进杯子里。</p>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1595743825637-cdafc8ad4173?auto=format&fit=crop&w=900&q=80" alt="店员手中正在处理新鲜水蜜桃的场景" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 桃味手记 -->
+  <section id="notes" aria-labelledby="notes-title" style="background:linear-gradient(180deg,#fffaf6,#fdf3f2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">PEACH NOTES</span>
+        <h2 id="notes-title">关于桃与奶的<em>桃味手记</em></h2>
+        <p>一些和戳桃子流牛奶有关的小观察、小知识、小场景，慢慢更新。</p>
+      </div>
+      <div class="note-grid">
+        <article class="note">
+          <span class="tag">选果</span>
+          <h3>水蜜桃为什么比油桃更适合做饮品</h3>
+          <p>水蜜桃果肉更软、汁水更充沛，戳开后纤维容易散开，和鲜奶融合得更自然。油桃香气偏清，果肉偏硬，更适合切片做装饰而非主角。</p>
+          <div class="note-foot">
+            <span style="color:var(--ink-soft)">2026-11-18</span>
+            <button class="fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="note">
+          <span class="tag">温度</span>
+          <h3>鲜奶为什么要保持低温</h3>
+          <p>温度升高会让奶香变得厚重甚至带腥。把鲜奶控制在四度左右，桃香会更清晰，入口也更清爽。这也是夏天这杯饮品格外好喝的原因。</p>
+          <div class="note-foot">
+            <span style="color:var(--ink-soft)">2026-11-05</span>
+            <button class="fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="note">
+          <span class="tag">口感</span>
+          <h3>果粒感到底从哪来</h3>
+          <p>不是靠加料，而是靠戳的力度。轻戳保留小块果肉，重戳得到更细的果茸。我们通常取中间程度，让吸管能吸起果粒，又不会堵住。</p>
+          <div class="note-foot">
+            <span style="color:var(--ink-soft)">2026-10-27</span>
+            <button class="fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="note">
+          <span class="tag">搭配</span>
+          <h3>桃味和什么茶底最合拍</h3>
+          <p>茉莉清甜，能放大桃子的花果香；乌龙焙火重，会和桃香互相压制。我们更常用茉莉冷萃，做出来的桃桃茉莉鲜奶层次更分明。</p>
+          <div class="note-foot">
+            <span style="color:var(--ink-soft)">2026-10-12</span>
+            <button class="fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="note">
+          <span class="tag">场景</span>
+          <h3>一杯戳桃子流牛奶的下午三点</h3>
+          <p>下午三点是门店最忙的时段。桃肉在杯里被戳开的声音，混着鲜奶倒入的轻响，成了这个时段最有辨识度的背景音。</p>
+          <div class="note-foot">
+            <span style="color:var(--ink-soft)">2026-09-30</span>
+            <button class="fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="note">
+          <span class="tag">储存</span>
+          <h3>现戳的桃肉不建议久放</h3>
+          <p>戳开的果肉接触空气后容易氧化变暗，香气也会流失。我们坚持现点现戳，不建议提前备好。家里做的话，也最好在十分钟内喝完。</p>
+          <div class="note-foot">
+            <span style="color:var(--ink-soft)">2026-09-16</span>
+            <button class="fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于戳桃子流牛奶的<em>常见问答</em></h2>
+        <p>把大家问得最多的几个问题整理在这里，没找到答案可以到页面底部留言。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">戳桃子流牛奶用的是罐头桃还是鲜桃？<span class="arrow">⌄</span></button>
+          <div class="faq-a"><p>只用当季鲜桃。门店每天从固定的桃园分两次到货，卖完即止。非桃季会下架相关产品，不拿罐头桃替代，这是我们坚持的底线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以调整甜度或换成植物奶吗？<span class="arrow">⌄</span></button>
+          <div class="faq-a"><p>经典款本身不加糖浆，甜度来自桃肉。如果需要更低甜，可以要求少放桃肉；植物奶方面目前提供燕麦奶替换，风味会偏谷物香，桃香依然清晰。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">戳开的桃肉需要马上喝完吗？<span class="arrow">⌄</span></button>
+          <div class="faq-a"><p>建议现做现饮。戳开的果肉接触空气后会慢慢氧化，放置超过半小时香气会明显减弱，口感也会变淡。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在家复刻时桃子和鲜奶的比例怎么定？<span class="arrow">⌄</span></button>
+          <div class="faq-a"><p>以一颗中等大小水蜜桃配两百毫升低温鲜奶为宜，大约是二比一。喜欢果味更浓可以少加奶，喜欢奶感更足可以适当增加鲜奶，但不建议超过三比一，否则桃香会被压住。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有捣棒，用什么工具戳桃肉最合适？<span class="arrow">⌄</span></button>
+          <div class="faq-a"><p>家用最顺手的是厚底勺子的勺背，或者一根干净的擀面杖端头。关键是力度轻、次数少，让果肉裂开而不成泥，果粒感才留得住。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 门店/合作 -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="shop-band">
+        <div>
+          <h2 id="contact-title">把戳桃子流牛奶带到你的城市</h2>
+          <p>我们正在开放城市合作与门店联营，如果你也相信一杯好喝的桃味饮品值得被认真对待，欢迎联系我们。</p>
+          <p>合作邮箱：hello@taozi-niunai.example · 门店时间：每日 10:00 - 21:30</p>
+        </div>
+        <div style="text-align:center">
+          <button class="btn" type="button" id="copyMail">复制合作邮箱</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section aria-labelledby="sub-title">
+    <div class="wrap subscribe">
+      <span class="eyebrow">NEWSLETTER</span>
+      <h2 id="sub-title" style="font-size:1.55rem">订阅桃味手记</h2>
+      <p style="color:var(--ink-soft);font-size:.95rem">每月一封，告诉你这个月桃子的状态、新品的思路，以及一些关于桃与奶的小知识。</p>
+      <form class="sub-form" id="subForm" novalidate>
+        <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+        <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" required>
+        <button class="btn" type="submit">立即订阅</button>
+      </form>
+      <p class="sub-msg" id="subMsg" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo"><span class="dot" aria-hidden="true"></span>戳桃子流牛奶</div>
+        <p style="font-size:.88rem;color:#c3b5c8;max-width:280px">鲜桃现戳，奶香流动。一杯属于夏天的桃味牛奶饮品，坚持当日鲜果、低温鲜奶与现点现做。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#flavor">风味档案</a></li>
+          <li><a href="#menu">桃味菜单</a></li>
+          <li><a href="#howto">现戳做法</a></li>
+          <li><a href="#story">品牌故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解更多</h3>
+        <ul>
+          <li><a href="#notes">桃味手记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系合作</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>分享本站</h3>
+        <ul>
+          <li><button class="share-link" type="button" id="copyLink">复制页面链接</button></li>
+          <li><button class="share-link" type="button" id="shareTip">分享给朋友</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 戳桃子流牛奶 · 保留所有权利</span>
+      <span>本页内容为品牌展示用途 · 鲜果与鲜奶均为当日供应</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.likes').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var heartEl = btn.querySelector('.heart');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      numEl.textContent = active ? n + 1 : Math.max(0, n - 1);
+      heartEl.textContent = active ? '♥' : '♡';
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '已收藏' : '收藏';
+      showToast(active ? '已加入你的桃味收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var answer = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      answer.style.maxHeight = open ? answer.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 搜索过滤：过滤菜单卡片与手记 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchables = Array.prototype.slice.call(document.querySelectorAll('.card, .note'));
+  searchInput.addEventListener('input', function(){
+    var q = this.value.trim().toLowerCase();
+    var matched = 0;
+    searchables.forEach(function(el){
+      var text = el.textContent.toLowerCase();
+      var hit = !q || text.indexOf(q) !== -1;
+      el.style.display = hit ? '' : 'none';
+      if(hit) matched++;
+    });
+    if(q){
+      searchInput.setAttribute('aria-label', '搜索“' + q + '”，匹配 ' + matched + ' 条内容');
+    }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ this.value = ''; this.dispatchEvent(new Event('input')); }
+  });
+
+  /* 复制链接 / 复制邮箱 */
+  function copyText(text, successMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(successMsg);
+      }).catch(function(){
+        fallbackCopy(text, successMsg);
+      });
+    } else {
+      fallbackCopy(text, successMsg);
+    }
+  }
+  function fallbackCopy(text, successMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast(successMsg); }
+    catch(err){ showToast('复制失败，请手动选择链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    copyText(window.location.href, '页面链接已复制');
+  });
+  document.getElementById('copyMail').addEventListener('click', function(){
+    copyText('hello@taozi-niunai.example', '合作邮箱已复制');
+  });
+  document.getElementById('shareTip').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: '戳桃子流牛奶 · 鲜桃现戳的桃味牛奶饮品',
+        text: '鲜桃现戳，奶香流动。',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('点击浏览器分享按钮，把这杯桃味分享出去');
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      subMsg.style.color = '#d9536b';
+      subMsg.textContent = '请填写一个有效的邮箱地址。';
+      return;
+    }
+    subMsg.style.color = '#4f8a6b';
+    subMsg.textContent = '订阅成功，桃味手记会在下个月送到你的邮箱。';
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "@id": "https://www.taozi-niunai.example/#brand",
+      "name": "戳桃子流牛奶",
+      "slogan": "鲜桃现戳，奶香流动",
+      "description": "戳桃子流牛奶是以当日鲜桃与低温鲜牛奶为原料的桃味饮品品牌，主打现点现戳的桃子牛奶饮品与夏日桃味饮品。",
+      "url": "https://www.taozi-niunai.example/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.taozi-niunai.example/#website",
+      "url": "https://www.taozi-niunai.example/",
+      "name": "戳桃子流牛奶",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.taozi-niunai.example/#brand" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "戳桃子流牛奶用的是罐头桃还是鲜桃？",
+          "acceptedAnswer": { "@type": "Answer", "text": "只用当季鲜桃。门店每天从固定的桃园分两次到货，卖完即止。非桃季会下架相关产品，不拿罐头桃替代。" }
+        },
+        {
+          "@type": "Question",
+          "name": "可以调整甜度或换成植物奶吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "经典款本身不加糖浆，甜度来自桃肉。需要更低甜可以要求少放桃肉，植物奶方面目前提供燕麦奶替换。" }
+        },
+        {
+          "@type": "Question",
+          "name": "在家复刻时桃子和鲜奶的比例怎么定？",
+          "acceptedAnswer": { "@type": "Answer", "text": "以一颗中等大小水蜜桃配两百毫升低温鲜奶为宜，大约二比一，不建议超过三比一。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+                                                                                                                </html>
